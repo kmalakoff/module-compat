@@ -1,8 +1,8 @@
 import Module from 'module';
 
-import applyInterop from './applyInterop.ts';
-import moduleType from './moduleType.ts';
-import supportsSyncRequireESM from './supportsSyncRequireESM.ts';
+import applyInterop from './apply-interop.ts';
+import moduleType from './module-type.ts';
+import supportsSyncRequireESM from './supports-sync-require-esm.ts';
 import type { LoadOptions } from './types.ts';
 
 // `node -e`, `node -p` and stdin scripts define require and __filename as globals, so a typeof check alone

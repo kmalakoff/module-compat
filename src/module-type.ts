@@ -2,7 +2,7 @@ import fs from 'fs';
 import moduleRoot from 'module-root-sync';
 import path from 'path';
 
-import extToModuleType from './extToModuleType.ts';
+import extToModuleType from './ext-to-module-type.ts';
 import type { ModuleType } from './types.ts';
 
 // Cache for package.json lookups

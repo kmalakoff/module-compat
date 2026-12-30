@@ -1,7 +1,7 @@
-export { default as extToModuleType } from './extToModuleType.ts';
-export { default as loadModule } from './loadModule.ts';
-export { default as loadModuleSync } from './loadModuleSync.ts';
-export { default as moduleType } from './moduleType.ts';
-export { default as supportsESM } from './supportsESM.ts';
-export { default as supportsSyncRequireESM } from './supportsSyncRequireESM.ts';
+export { default as extToModuleType } from './ext-to-module-type.ts';
+export { default as loadModule } from './load-module.ts';
+export { default as loadModuleSync } from './load-module-sync.ts';
+export { default as moduleType } from './module-type.ts';
+export { default as supportsESM } from './supports-esm.ts';
+export { default as supportsSyncRequireESM } from './supports-sync-require-esm.ts';
 export * from './types.ts';
